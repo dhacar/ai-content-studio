@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (contains your real API key — never commit this)
+.env
+
+# Generated content suites (large, regenerated on demand)
+output/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/

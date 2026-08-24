@@ -1,0 +1,15 @@
+{
+  "name": "ai-content-studio",
+  "version": "1.0.0",
+  "description": "Master Project: a complete AI content pipeline — article + summary + social posts, header + thumbnail images, narrated audio, quality-controlled with retries/fallbacks, exported as a zipped content suite.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "openai": "^4.52.0",
+    "dotenv": "^16.4.5",
+    "archiver": "^7.0.1"
+  }
+}
